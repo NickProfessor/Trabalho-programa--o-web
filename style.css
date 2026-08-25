@@ -1,0 +1,490 @@
+/* CONFIGURAÇÕES BÁSICAS PARA INÍCIO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(54, 32, 65);
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    width: 95%;
+    margin: 0 auto;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 1em 0;
+}
+
+section h2 {
+    margin: 1em 0;
+    color: rgb(237, 200, 255);
+}
+
+
+/* =========================
+   MENU MOBILE
+========================= */
+
+header {
+    display: none;
+    position: fixed;
+    z-index: 10;
+
+    width: 95%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    flex-direction: column;
+    gap: 0.4em;
+
+    padding: 10px 0;
+
+    background-color: rgb(23, 1, 29);
+
+    border-radius: 0 0 8px 8px;
+}
+
+header a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 10px;
+}
+
+header a:hover {
+    color: rgb(168, 167, 164);
+}
+
+
+/* =========================
+   BOTÃO DO MENU
+========================= */
+
+.menu-btn {
+    position: fixed;
+    z-index: 20;
+
+    top: 0;
+    right: 2.5%;
+
+    width: 40px;
+    height: 40px;
+
+    background-color: rgb(36, 18, 36);
+
+    border: none;
+    border-radius: 0 0 8px 8px;
+
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   SOBRE MIM
+========================= */
+
+#sobre-mim {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    background-color: blueviolet;
+
+    padding: 1em;
+
+    border-radius: 10px;
+}
+
+#sobre-mim h2 {
+    margin-top: 0;
+}
+
+#sobre-mim h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5em;
+}
+
+#sobre-mim p {
+    line-height: 1.5;
+}
+
+#sobre-mim img {
+    display: block;
+
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+
+    margin: 0 auto;
+
+    border-radius: 8px;
+}
+
+
+/* =========================
+   FORMAÇÃO
+========================= */
+
+.lista-formacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.item-formacoes {
+    background-color: rgb(23, 1, 29);
+
+    padding: 1em;
+
+    border-radius: 8px;
+
+    overflow-wrap: break-word;
+}
+
+.curso {
+    font-size: 1rem;
+    margin-bottom: 0.5em;
+}
+
+.escola {
+    color: rgb(237, 200, 255);
+}
+
+
+/* =========================
+   PORTFÓLIO
+========================= */
+
+.lista-projetos {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.item-projeto {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    background-color: rgb(23, 1, 29);
+
+    padding: 1em;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.item-projeto>div {
+    min-width: 0;
+}
+
+.nome-projeto {
+    font-size: 1rem;
+    margin-bottom: 0.5em;
+}
+
+.descricao-projeto {
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+.previa-projeto {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+
+    border-radius: 6px;
+
+    margin-bottom: 0.5em;
+}
+
+.item-projeto a {
+    display: inline-block;
+
+    color: rgb(237, 200, 255);
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.item-projeto a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   CONTATO
+========================= */
+
+#contato {
+    padding-bottom: 3em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+
+    background-color: rgb(23, 1, 29);
+
+    padding: 1em;
+
+    border-radius: 8px;
+}
+
+.mensagem-forms {
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    color: rgb(237, 200, 255);
+
+    margin-bottom: 0.5em;
+}
+
+form label {
+    margin-top: 0.5em;
+}
+
+form input,
+form textarea {
+    width: 100%;
+
+    padding: 0.7em;
+
+    background-color: rgb(54, 32, 65);
+
+    border: 1px solid rgb(168, 167, 164);
+    border-radius: 5px;
+
+    color: white;
+
+    font-size: 1rem;
+}
+
+form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 1em;
+    padding: 0.8em;
+
+    background-color: blueviolet;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: rgb(137, 43, 226);
+}
+
+
+/* =========================
+   IMAGENS
+========================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   TELAS COMO TABLET
+========================= */
+
+@media (min-width: 768px) {
+
+    main {
+        width: 90%;
+    }
+
+    /* MENU */
+
+    header {
+        display: flex;
+        position: static;
+
+        width: 100%;
+        transform: none;
+
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        gap: 2em;
+
+        margin-bottom: 2em;
+
+        background-color: transparent;
+    }
+
+    header a {
+        padding: 10px;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+
+    /* SOBRE MIM */
+
+    #sobre-mim {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+
+        padding: 2em;
+    }
+
+    #sobre-mim h2 {
+        grid-column: 1 / -1;
+    }
+
+    #sobre-mim>div:last-child {
+        display: flex;
+        justify-content: center;
+    }
+
+
+    /* FORMAÇÃO */
+
+    .lista-formacoes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* PORTFÓLIO */
+
+    .lista-projetos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .item-projeto {
+        height: 100%;
+    }
+
+
+    /* CONTATO */
+
+    form {
+        max-width: 700px;
+        width: 100%;
+        margin: 0 auto;
+    }
+}
+
+
+/* =========================
+   TELASDESKTOP
+========================= */
+
+@media (min-width: 1024px) {
+
+    main {
+        width: 85%;
+        max-width: 1200px;
+    }
+
+
+    /* MENU */
+
+    header {
+        gap: 3em;
+
+        padding: 1em 0;
+
+        margin-bottom: 3em;
+    }
+
+    header a {
+        font-size: 1.1rem;
+    }
+
+
+    /* SOBRE MIM */
+
+    #sobre-mim {
+        grid-template-columns: 1fr 1fr;
+
+        padding: 2em 3em;
+    }
+
+    #sobre-mim h2 {
+        font-size: 2rem;
+    }
+
+    #sobre-mim h4 {
+        font-size: 1.5rem;
+    }
+
+    #sobre-mim p {
+        font-size: 1.1rem;
+    }
+
+
+    /* FORMAÇÃO */
+
+    .lista-formacoes {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .item-formacoes {
+        min-height: 130px;
+    }
+
+
+    /* PORTFÓLIO */
+
+    .lista-projetos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .item-projeto {
+        padding: 1.2em;
+    }
+
+
+    /* CONTATO */
+
+    form {
+        max-width: 800px;
+        padding: 2em;
+    }
+}

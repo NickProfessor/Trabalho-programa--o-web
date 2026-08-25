@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 
+<!-- CONFIGURAÇÕES DO CABEÇALHO -->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +10,9 @@
     <title>Currículo online</title>
 </head>
 
+
 <body>
+    <!-- ESTRUTURA DO HEADER -->
     <header>
         <a href="#sobre-mim">Sobre mim</a>
         <a href="#formacao">Formação</a>
@@ -17,128 +21,101 @@
     </header>
     <button class="menu-btn">☰</button>
 
-    <section id="sobre-mim">
-        <h2>Sobre mim</h2>
-        <div>
-            <h4>Nickollas Gonçalves Silva</h4>
-            <p>Sou estudante de Análise e Desenvolvimento de Sistemas pela Uninter, e faço licenciatura em matemática
-                pela Univesp. <br>
-                Amo computadores, sistemas, números, e ensinar. <br></p>
-        </div>
-        <div>
-            <img src="img/nick-hacker.jpg" alt="imagem do nickollas hacker">
-        </div>
-    </section>
-    <section id="formacao">
-        <h2>Formação</h2>
-        <div class="lista-formacoes">
-            <div class="item-formacoes">
-                <h5 class="curso">Tecnólogo em Análise e Desenvolvimento de Sistemas - 2 Período</h5>
-                <p class="escola">UNINTER</p>
+    <!-- ESTRUTURA DO MAIN -->
+    <main>
+        <section id="sobre-mim">
+            <h2>Sobre mim</h2>
+            <div>
+                <h4>Nickollas Gonçalves Silva</h4>
+                <p>Sou estudante de Análise e Desenvolvimento de Sistemas pela Uninter, e faço licenciatura em
+                    matemática
+                    pela Univesp. <br>
+                    Amo computadores, sistemas, números, e ensinar. <br></p>
             </div>
-            <div class="item-formacoes">
-                <h5 class="curso">Licenciatura em Matemática - 1 Periodo</h5>
-                <p class="escola">Univesp</p>
+            <div>
+                <img src="img/nick-hacker.jpg" alt="imagem do nickollas hacker">
             </div>
-            <div class="item-formacoes">
-                <h5 class="curso">Técnico em Informática para Internet - Concluído em 2025</h5>
-                <p class="escola">ETEC</p>
-            </div>
-        </div>
-    </section>
-    <section id="portfolio">
-        <h2>Portfólio</h2>
-        <div class="lista-projetos">
-            <div class="item-projeto">
-                <div>
-                    <h5 class="nome-projeto">Lorem ipsum dolor, sit amet consectetur adipisicing</h5>
-                    <p class="descricao-projeto"></p>
+        </section>
+        <section id="formacao">
+            <h2>Formação</h2>
+            <div class="lista-formacoes">
+                <div class="item-formacoes">
+                    <h5 class="curso">Tecnólogo em Análise e Desenvolvimento de Sistemas - 2 Período</h5>
+                    <p class="escola">UNINTER</p>
                 </div>
-                <div>
-                    <img src="https://imgs.search.brave.com/AlY8MVIwBF2UqUnRwrRy9QxmTgPGu8AgGqUu7eVU1jQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9w/YXN0ZWxfZ2x5cGgv/MTIwMC9pbWFnZS5q/cGc"
-                        alt="" class="previa-projeto">
-                    <a href="#">Ver projeto</a>
+                <div class="item-formacoes">
+                    <h5 class="curso">Licenciatura em Matemática - 1 Periodo</h5>
+                    <p class="escola">Univesp</p>
+                </div>
+                <div class="item-formacoes">
+                    <h5 class="curso">Técnico em Informática para Internet - Concluído em 2025</h5>
+                    <p class="escola">ETEC</p>
                 </div>
             </div>
-            <div class="item-projeto">
-                <div>
-                    <h5 class="nome-projeto">Lorem ipsum dolor, sit amet consectetur adipisicing</h5>
-                    <p class="descricao-projeto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo id
-                        quis rerum, officiis assumenda labore hic nihil, provident error exercitationem aut deserunt
-                        accusamus, modi porro aspernatur repudiandae quasi dolore excepturi!</p>
+        </section>
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+            <div class="lista-projetos">
+                <div class="item-projeto">
+                    <div>
+                        <h5 class="nome-projeto">Videos do Nick</h5>
+                        <p class="descricao-projeto">Trabalhei nesse projeto durante meu curso técnico. O intuíto era
+                            centralizar em um único lugar todos os vídeos que eu gravava para ensinar html, css e js
+                            básico para meus colegas</p>
+                    </div>
+                    <div>
+                        <img src="img/projeto-videos-nick.png" alt="imagem do projeto videos do nick"
+                            class="previa-projeto">
+                        <a href="https://github.com/NickProfessor/videos-do-nick">Ver projeto</a>
+                    </div>
                 </div>
-                <div>
-                    <img src="https://imgs.search.brave.com/AlY8MVIwBF2UqUnRwrRy9QxmTgPGu8AgGqUu7eVU1jQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9w/YXN0ZWxfZ2x5cGgv/MTIwMC9pbWFnZS5q/cGc"
-                        alt="" class="previa-projeto">
-                    <a href="#">Ver projeto</a>
+                <div class="item-projeto">
+                    <div>
+                        <h5 class="nome-projeto">Alura Play</h5>
+                        <p class="descricao-projeto">Projeto desenvolvido durante um curso de introdutório de html e css
+                            da Alura. Aprendi diversos conceitos graças a esse projeto</p>
+                    </div>
+                    <div>
+                        <img src="img/projeto-alura-play.png" alt="" class="previa-projeto">
+                        <a href="https://github.com/NickProfessor/alura-play">Ver projeto</a>
+                    </div>
                 </div>
+                <div class="item-projeto">
+                    <div>
+                        <h5 class="nome-projeto">Biblietec</h5>
+                        <p class="descricao-projeto">Esse projeto foi desenvolvido para atender a um trabalho do curso
+                            técnico em informática para Internet que fiz. O projeto consistia em criar um site web com
+                            tecnologias conhecidas. Utilizei o framework React e trabalhei com consumo de API também.
+                            Foi bem divertido desenvolvê-lo</p>
+                    </div>
+                    <div>
+                        <img src="img/projeto-biblietec.png" alt="" class="previa-projeto">
+                        <a href="https://github.com/NickProfessor/biblietec-vite-app">Ver projeto</a>
+                    </div>
+                </div>
+
             </div>
-            <div class="item-projeto">
-                <div>
-                    <h5 class="nome-projeto">Lorem ipsum dolor, sit amet consectetur adipisicing</h5>
-                    <p class="descricao-projeto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo id
-                        quis rerum, officiis assumenda labore hic nihil, provident error exercitationem aut deserunt
-                        accusamus, modi porro aspernatur repudiandae quasi dolore excepturi!</p>
-                </div>
-                <div>
-                    <img src="https://imgs.search.brave.com/AlY8MVIwBF2UqUnRwrRy9QxmTgPGu8AgGqUu7eVU1jQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9w/YXN0ZWxfZ2x5cGgv/MTIwMC9pbWFnZS5q/cGc"
-                        alt="" class="previa-projeto">
-                    <a href="#">Ver projeto</a>
-                </div>
-            </div>
-            <div class="item-projeto">
-                <div>
-                    <h5 class="nome-projeto">Lorem ipsum dolor, sit amet consectetur adipisicing</h5>
-                    <p class="descricao-projeto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo id
-                        quis rerum, officiis assumenda labore hic nihil, provident error exercitationem aut deserunt
-                        accusamus, modi porro aspernatur repudiandae quasi dolore excepturi!</p>
-                </div>
-                <div>
-                    <img src="https://imgs.search.brave.com/AlY8MVIwBF2UqUnRwrRy9QxmTgPGu8AgGqUu7eVU1jQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9w/YXN0ZWxfZ2x5cGgv/MTIwMC9pbWFnZS5q/cGc"
-                        alt="" class="previa-projeto">
-                    <a href="#">Ver projeto</a>
-                </div>
-            </div>
-            <div class="item-projeto">
-                <div>
-                    <h5 class="nome-projeto">Lorem ipsum dolor, sit amet consectetur adipisicing</h5>
-                    <p class="descricao-projeto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo id
-                        quis rerum, officiis assumenda labore hic nihil, provident error exercitationem aut deserunt
-                        accusamus, modi porro aspernatur repudiandae quasi dolore excepturi!</p>
-                </div>
-                <div>
-                    <img src="https://imgs.search.brave.com/AlY8MVIwBF2UqUnRwrRy9QxmTgPGu8AgGqUu7eVU1jQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9w/YXN0ZWxfZ2x5cGgv/MTIwMC9pbWFnZS5q/cGc"
-                        alt="" class="previa-projeto">
-                    <a href="#">Ver projeto</a>
-                </div>
-            </div>
-            <div class="item-projeto">
-                <div>
-                    <h5 class="nome-projeto">Lorem ipsum dolor, sit amet consectetur adipisicing</h5>
-                    <p class="descricao-projeto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo id
-                        quis rerum, officiis assumenda labore hic nihil, provident error exercitationem aut deserunt
-                        accusamus, modi porro aspernatur repudiandae quasi dolore excepturi!</p>
-                </div>
-                <div>
-                    <img src="https://imgs.search.brave.com/AlY8MVIwBF2UqUnRwrRy9QxmTgPGu8AgGqUu7eVU1jQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9w/YXN0ZWxfZ2x5cGgv/MTIwMC9pbWFnZS5q/cGc"
-                        alt="" class="previa-projeto">
-                    <a href="#">Ver projeto</a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section>
-        <h2>Contato</h2>
-        <form action="">
-            <p class="mensagem-forms">Mande sua mensagem!</p>
-            <label for="nome-contato">Insira seu nome:</label>
-            <input type="text" name="nome-contato" id="nome-contato">
-            <label for="email-contato">Insira seu email:</label>
-            <input type="email" name="email-contato" id="email-contato">
-            <label for="mensagem-contato">Escreva sua mensagem:</label>
-            <textarea name="mensagem-contato" id="mensagem-contato"></textarea>
-        </form>
-    </section>
+        </section>
+        <section id="contato">
+            <h2>Contato</h2>
+            <form id="form-contato">
+                <p class="mensagem-forms">Mande sua mensagem!</p>
+
+                <label for="nome-contato">Insira seu nome:</label>
+                <input type="text" name="nome-contato" id="nome-contato">
+
+                <label for="email-contato">Insira seu email:</label>
+                <input type="email" name="email-contato" id="email-contato">
+
+                <label for="mensagem-contato">Escreva sua mensagem:</label>
+                <textarea name="mensagem-contato" id="mensagem-contato"></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
